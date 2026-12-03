@@ -4,7 +4,7 @@
 
 **Building systems at the intersection of software, AI, and hardware.**
 
-From test platforms with traceable RAG engines to ambient computing on ESP32 — I ship things that run, with零依赖 as a design choice.
+From test platforms with traceable RAG engines to ambient computing on ESP32 — building things that actually run, with zero dependencies by design.
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
